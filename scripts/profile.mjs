@@ -58,10 +58,10 @@ export function hero(t) {
         </div>
       </div>
       <div class="bio">
-        <p>${t(`At HKUST, I study <b>AI for chip design</b> with ${mentor}. I build agents that write RTL, optimize circuits, and discover new algorithms for electronic design automation.`,
-             `我在香港科技大学电子与计算机工程系攻读博士学位，导师为${mentor}。我研究<b>智能芯片设计</b>，探索如何让智能体编写 RTL、优化电路，并发现新的电子设计自动化算法。`)}</p>
-        <p>${t(`As a Qingyun Research Intern at ${org}, I focus on <b>post‑training and evaluation</b> for language models and agents.`,
-             `我目前在${org}担任青云研究实习生，主要研究<b>大语言模型与智能体的后训练和评测</b>。`)}</p>
+        <p>${t(`I study <b>AI for chip design</b> under the supervision of ${mentor} at HKUST. I explore how AI agents can help engineers write RTL, optimize circuits, and discover new algorithms for electronic design automation.`,
+             `我在香港科技大学电子与计算机工程系攻读博士学位。在${mentor}的指导下，我研究<b>智能芯片设计</b>，探索智能体如何帮助工程师编写 RTL、优化电路和发现新的电子设计自动化算法。`)}</p>
+        <p>${t(`As a Research Intern at ${org}, I focus on <b>post‑training and evaluation</b> for language models and agents.`,
+             `我目前在${org}担任研究实习生，主要研究<b>大语言模型与智能体的后训练和评测</b>。`)}</p>
       </div>
       <div class="social">
         <a class="email" href="mailto:${contact.email}">${icon('mail')}${t('Email','邮件')}</a>
@@ -167,8 +167,8 @@ export function talks(t) {
 
 export function experience(t) {
   const entries = [
-    [t('Jan 2026 – Present','2026.01 至今'),t('Tencent Hunyuan','腾讯混元'),t('Qingyun Research Intern · Shenzhen','青云研究实习生 · 深圳'),t('I build datasets, design rewards for reinforcement learning, and evaluate language models and agents.','构建训练数据，设计强化学习奖励，研究语言模型与智能体的评测方法。')],
-    [t('Aug 2023 – Present','2023.08 至今'),t('Hong Kong University of Science and Technology','香港科技大学'),t('PhD Candidate · Electronic and Computer Engineering','电子与计算机工程系 · 博士研究生'),t('I work with Prof. Zhiyao Xie on AI for chip design, GPU algorithms and high-performance computing.','师从谢知遥教授，研究智能芯片设计、GPU 算法与高性能计算。')],
+    [t('Jan 2026 – Present','2026.01 至今'),t('Tencent Hunyuan','腾讯混元'),t('Research Intern · Shenzhen','研究实习生 · 深圳'),t('I build datasets, design rewards for reinforcement learning, and evaluate language models and agents.','构建训练数据，设计强化学习奖励，研究语言模型与智能体的评测方法。')],
+    [t('Aug 2023 – Present','2023.08 至今'),t('Hong Kong University of Science and Technology','香港科技大学'),t('PhD Candidate · Electronic and Computer Engineering','电子与计算机工程系 · 博士研究生'),t('Under the supervision of Prof. Zhiyao Xie, I study AI for chip design, GPU algorithms, and high-performance computing.','师从谢知遥教授，研究智能芯片设计、GPU 算法与高性能计算。')],
     [t('Sep 2019 – Jul 2023','2019.09 – 2023.07'),t('Beihang University','北京航空航天大学'),t('BEng · Electrical Engineering','电气工程 · 工学学士'),t('Outstanding Graduate, Class of 2023.','2023 届优秀毕业生。')]
   ];
   return `<section class="block split" id="experience" aria-labelledby="exp-title"><h2 id="exp-title">${t('Experience','研究与教育经历')}</h2>

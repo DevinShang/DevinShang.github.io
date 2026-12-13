@@ -1,0 +1,22 @@
+const shapes = {
+  moon: '<path d="M21 13a9 9 0 1 1-10-10 7.4 7.4 0 0 0 10 10Z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
+  language: '<path d="M2 5h12M8 2v3M4 8c1.5 3 4 5 7 7m1-10c-1 5-4 9-10 12m10 4 5-13 5 13m-8-5h6"/>',
+  menu: '<path d="M3 6h18M3 12h18M3 18h18"/>',
+  x: '<path d="M5 5l14 14M5 19 19 5"/>',
+  arrow: '<path d="M5 19 19 5M6 5h13v13"/>',
+  down: '<path d="M5 5 19 19M6 19h13V6"/>',
+  next: '<path d="M3 12h18m-7-7 7 7-7 7"/>',
+  up: '<path d="M12 21V3m-7 7 7-7 7 7"/>',
+  info: '<circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.4"/>',
+  mail: '<rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/>',
+  scholar: '<path fill="currentColor" stroke="none" d="M0 9.5 12 0l12 9.5-4.7 3.8a8 8 0 0 0-14.6 0z"/><circle cx="12" cy="16.5" r="6.6" fill="currentColor" stroke="none"/>',
+  github: '<path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.63 22.42c.58.11.78-.25.78-.56v-2.2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.11-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.17a10.9 10.9 0 0 1 5.74 0c2.2-1.48 3.16-1.17 3.16-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.82 1.18 3.08 0 4.41-2.7 5.38-5.26 5.67.42.36.78 1.05.78 2.13v3.22c0 .31.21.68.79.56A11.5 11.5 0 0 0 12 .8Z"/>',
+  linkedin: '<path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1.2 7.6H8v9.3H5.2zM6.6 5a1.65 1.65 0 1 0 .01 3.3A1.65 1.65 0 0 0 6.6 5ZM10 9.6h2.75v1.27c.7-1 1.63-1.5 2.93-1.5 2.45 0 3.48 1.45 3.48 4v5.52H16.3v-5c0-1.3-.48-2.07-1.58-2.07-1.27 0-1.83.84-1.83 2.26v4.8H10z"/>',
+  search: '<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
+  award: '<circle cx="12" cy="9" r="6.5"/><path d="M8 14 6 22l6-3 6 3-2-8"/>',
+  talk: '<rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10.5a7 7 0 0 0 14 0m-7 7V22m-4 0h8"/>',
+  cup: '<path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-4 0h8"/>',
+  copy: '<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/>',
+};
+export const icon = (name,size=18) => `<svg class="icon ${name}" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">${shapes[name]}</svg>`;

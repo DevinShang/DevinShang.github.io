@@ -1,0 +1,198 @@
+{
+ "citations": {
+  "all": 1908,
+  "since": 1907,
+  "since_year": 2021
+ },
+ "h_index": {
+  "all": 14,
+  "since": 14
+ },
+ "i10_index": {
+  "all": 16,
+  "since": 16
+ },
+ "cites_per_year": {
+  "2024": 161,
+  "2025": 591,
+  "2026": 1147
+ },
+ "papers": [
+  {
+   "title": "Rtllm: An open-source benchmark for design rtl generation with large language model",
+   "citations": 561,
+   "year": 2024,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:UeHWp8X0CEIC"
+  },
+  {
+   "title": "Rtlcoder: Fully open-source and efficient llm-assisted rtl code generation technique",
+   "citations": 264,
+   "year": null,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:hqOjcs7Dif8C"
+  },
+  {
+   "title": "Rtlcoder: Outperforming gpt-3.5 in design rtl generation with our open-source dataset and lightweight solution",
+   "citations": 246,
+   "year": 2024,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:8k81kl-MbHgC"
+  },
+  {
+   "title": "Assertllm: Generating hardware verification assertions from design specifications via multi-llms",
+   "citations": 146,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:_FxGoFyzp5QC"
+  },
+  {
+   "title": "Assertllm: Generating and evaluating hardware verification assertions from design specifications via multi-llms",
+   "citations": 136,
+   "year": 2024,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:MXK_kJrjxJIC"
+  },
+  {
+   "title": "Openllm-rtl: Open dataset and benchmark for llm-aided design rtl generation",
+   "citations": 118,
+   "year": 2024,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:Y0pCki6q_DkC"
+  },
+  {
+   "title": "Masterrtl: A pre-synthesis ppa estimation framework for any rtl design",
+   "citations": 102,
+   "year": 2023,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:IjCSPb-OGe4C"
+  },
+  {
+   "title": "A survey of circuit foundation model: Foundation ai models for vlsi circuit design and eda",
+   "citations": 70,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:LkGwnXOMwfcC"
+  },
+  {
+   "title": "Circuitfusion: multimodal circuit representation learning for agile chip design",
+   "citations": 39,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:WF5omc3nYNoC"
+  },
+  {
+   "title": "Annotating slack directly on your verilog: Fine-grained rtl timing evaluation for early optimization",
+   "citations": 36,
+   "year": 2024,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:Tyk-4Ss8FVUC"
+  },
+  {
+   "title": "Nettag: A multimodal rtl-and-layout-aligned netlist foundation model via text-attributed graph",
+   "citations": 34,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:roLk4NBRz8UC"
+  },
+  {
+   "title": "Transferable presynthesis PPA estimation for RTL designs with data augmentation techniques",
+   "citations": 29,
+   "year": 2024,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:ufrVoPGSRksC"
+  },
+  {
+   "title": "Dr. RTL: Autonomous Agentic RTL Optimization through Tool-Grounded Self-Improvement",
+   "citations": 26,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:3fE2CSJIrl8C"
+  },
+  {
+   "title": "A self-supervised, pre-trained, and cross-stage-aligned circuit encoder provides a foundation for various design tasks",
+   "citations": 19,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:zYLM7Y9cAGgC"
+  },
+  {
+   "title": "A New Benchmark for the Appropriate Evaluation of RTL Code Optimization",
+   "citations": 14,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:KlAtU1dfN6UC"
+  },
+  {
+   "title": "Hlsdebugger: Identification and correction of logic bugs in hls code with llm solutions",
+   "citations": 13,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:Zph67rFs4hoC"
+  },
+  {
+   "title": "RTL-BenchLS: A Large-Scale Benchmark for RTL Reasoning and Generation with Large Language Models",
+   "citations": 8,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:mVmsd5A6BfQC"
+  },
+  {
+   "title": "Towards big data in AI for EDA research: Generation of new pseudo circuits at RTL stage",
+   "citations": 8,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:YsMSGLbcyi4C"
+  },
+  {
+   "title": "Sync-llm: Generation of large-scale synthetic circuit code with hierarchical language models",
+   "citations": 7,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:4TOpqqG69KYC"
+  },
+  {
+   "title": "Geneda: Unleashing generative reasoning on netlist via multimodal encoder-decoder aligned foundation model",
+   "citations": 7,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:qxL8FJ1GzNcC"
+  },
+  {
+   "title": "GenEDA: Towards generative Netlist functional reasoning via cross-modal circuit encoder-decoder alignment",
+   "citations": 6,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:YOwf2qJgpHMC"
+  },
+  {
+   "title": "Syncircuit: Automated generation of new synthetic rtl circuits can enable big data in circuits",
+   "citations": 5,
+   "year": 2025,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:ULOm3_A8WrAC"
+  },
+  {
+   "title": "CorrectRTL: Boost RTL Generation Quality Through Automated Self-Correction with Instruction Decomposition",
+   "citations": 4,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:QIV2ME_5wuYC"
+  },
+  {
+   "title": "RTL-BenchMT: Dynamic maintenance of RTL generation benchmark through agent-assisted analysis and revision",
+   "citations": 4,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:4DMP91E08xMC"
+  },
+  {
+   "title": "Archpower: Dataset for architecture-level power modeling of modern cpu design",
+   "citations": 3,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:aqlVkmm33-oC"
+  },
+  {
+   "title": "ReadyPower: A Reliable, Interpretable, and Handy Architectural Power Model Based on Analytical Framework",
+   "citations": 2,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:kNdYIx-mwKoC"
+  },
+  {
+   "title": "ICP: Exploiting Instruction Correlation for Prefetching Irregular Memory Accesses",
+   "citations": 1,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:M3ejUd6NZC8C"
+  },
+  {
+   "title": "IMPart: Integration of Memetic Operations into Multi-Level Framework for Large-k-Way Hypergraph Partitioning",
+   "citations": 0,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:9ZlFYXVOiuMC"
+  },
+  {
+   "title": "MFSPart: A Generalized Partitioning Framework for Multi-FPGA Systems and Its Ensemble-Based Extension",
+   "citations": 0,
+   "year": 2026,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ahEc590AAAAJ&pagesize=100&citation_for_view=ahEc590AAAAJ:Wp0gIr-vW9MC"
+  }
+ ],
+ "source": "https://scholar.google.com/citations?user=ahEc590AAAAJ",
+ "updated_at": "2026-12-12T19:32:56Z"
+}

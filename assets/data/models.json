@@ -1,0 +1,12 @@
+{
+  "source": "https://huggingface.co/api/models?author=ishorn5&expand[]=downloadsAllTime",
+  "updated_at": "2026-12-12T19:20:01Z",
+  "models": {
+    "ishorn5/RTLCoder-Deepseek-v1.1": 84327,
+    "ishorn5/RTLCoder-v1.1": 11834,
+    "ishorn5/RTLCoder-v1.1-gguf-4bit": 2395,
+    "ishorn5/RTLCoder-v1.1-gptq-4bit": 994,
+    "ishorn5/RTLCoder-Z-v1.0": 440,
+    "ishorn5/RTLCoder-Z-GPTQ4bit-v1.0": 84
+  }
+}

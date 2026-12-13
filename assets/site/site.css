@@ -51,15 +51,14 @@ nav a[aria-current]::after{content:"";position:absolute;height:2px;bottom:3px;le
 h1,h2{font-family:var(--serif);font-weight:400;text-wrap:balance}
 h1{display:flex;align-items:baseline;font-size:clamp(66px,6.4vw,91px);line-height:.98;letter-spacing:-.036em;gap:20px;white-space:nowrap}
 h1 span{font:400 28px/1 "Songti SC","Noto Serif CJK SC",serif;color:var(--quiet);letter-spacing:.08em}
-.role{gap:11px;line-height:1.5;color:var(--body);font-weight:500;font-size:15px;margin-top:10px;letter-spacing:-.01em}
-.role i{width:4px;height:4px;background:var(--quiet);border-radius:50%}
-.role a,.bio a,.go,.resources a,.cite,dialog h3 a,.more,.breakdown a{color:var(--accent)}
+.role{line-height:1.5;color:var(--body);font-weight:500;font-size:15px;margin-top:10px;letter-spacing:-.01em}
+.bio a,.go,.resources a,.cite,dialog h3 a,.more,.breakdown a{color:var(--accent)}
 .bio{max-width:598px;margin:24px 0;font-size:clamp(16px,1.32vw,18px);line-height:1.66;color:var(--body);letter-spacing:-.014em}
 .bio p+p{margin-top:13px}
 .bio b,.bio a{font-weight:580}
 .bio b{color:var(--ink)}
 .bio a{white-space:nowrap}
-.bio a:hover,.role a:hover,.resources a:hover,.cite:hover,.go:hover,.breakdown a:hover,dialog h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.bio a:hover,.resources a:hover,.cite:hover,.go:hover,.breakdown a:hover,dialog h3 a:hover{text-decoration:underline;text-underline-offset:4px}
 .social{gap:clamp(17px,2.05vw,32px);flex-wrap:wrap;font-size:14px;font-weight:540;letter-spacing:-.015em}
 .social a,.email{gap:8px;min-height:40px}
 .email{background:#00664e;color:white;border-radius:7px;padding:0 17px;width:max-content;font:550 14px/1.5 Inter,sans-serif}
@@ -219,8 +218,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:20px;background:var(--ti
   nav a{font-size:15px;padding:14px 0}
   nav a[aria-current]::after{display:none}
   .hero{grid-template-columns:57% 43%;padding-block:40px}
-  .role{gap:7px;font-size:13px}
-  .role i{width:3px;height:3px}
+  .role{font-size:13px}
   .identity{gap:14px}
   .identity img{width:75px;height:75px}
   h1{font-size:60px}
@@ -297,7 +295,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:20px;background:var(--ti
   .identity img{width:clamp(55px,17vw,80px);height:auto}
   h1{font-size:clamp(45px,13vw,62px);gap:13px}
   h1 span{font-size:20px}
-  .role{font-size:clamp(10px,2.96vw,14px);gap:6px;margin-top:7px;letter-spacing:-.02em;white-space:nowrap}
+  .role{font-size:clamp(12px,3.45vw,14px);margin-top:7px;letter-spacing:-.02em;white-space:nowrap}
   .bio{font-size:15.5px;margin-block:22px 16px;line-height:1.65}
   .hero{padding-top:31px}
   .stats{margin-top:24px;gap:0;align-items:stretch}
@@ -347,7 +345,6 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:20px;background:var(--ti
   .social{gap:8px;font-size:12px}
   .social .email{font-size:12px;padding-inline:10px}
   .identity{gap:11px}
-  .role{font-size:clamp(9px,2.98vw,11px)}
   .stat>span{font-size:11px}
   .filters{flex-wrap:wrap;justify-content:flex-start;gap:3px}
   .filters button{font-size:11px;padding:7px 5px}
@@ -363,7 +360,6 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:20px;background:var(--ti
   .filters{display:grid;grid-template-columns:1fr 1fr}
   .filters button{font-size:12px;text-align:center}
   h1{font-size:41px}
-  .role{font-size:2.85vw}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

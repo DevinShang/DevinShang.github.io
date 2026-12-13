@@ -45,6 +45,7 @@ all('[data-modal]').forEach(trigger=>trigger.onclick = event=>{
 });
 
 const records=all('.paper');
+const firstCount=records.filter(el=>el.dataset.first==='true').length;
 const filters=all('[data-filter]');
 const search=one('#search');
 const expand=one('#expand');
@@ -66,7 +67,12 @@ function filter(next=mode) {
   filters.forEach(b=>b.setAttribute('aria-pressed',String(mode===b.dataset.filter)));
   one('#empty').hidden=count>0;
   expand.hidden=mode==='all' || words.length>0;
-  one('#result-count').textContent=t(`${count} of ${records.length}`, `显示 ${count} / ${records.length}`);
+  const nextMode=mode==='selected' && count<firstCount ? 'first' : 'all';
+  expand.dataset.next=nextMode;
+  all('[data-more]').forEach(label=>label.hidden=label.dataset.more!==nextMode);
+  one('#result-count').textContent=mode==='selected' || mode==='first'
+    ? t(`First / co-first author · ${count} of ${firstCount}`, `一作与共一 · ${count} / ${firstCount} 篇`)
+    : t(`${count} of ${records.length}`, `显示 ${count} / ${records.length}`);
 }
 filters.forEach(b=>b.onclick=()=>filter(b.dataset.filter));
 search.oninput = () => filter(mode==='selected' && search.value.trim() ? 'all' : mode);
@@ -76,9 +82,9 @@ function showAll() {
 }
 one('#reset').onclick=()=>{showAll();search.focus()};
 expand.onclick=()=>{
-  showAll();
+  filter(expand.dataset.next);
   one('#pubs').scrollIntoView();
-  one('[data-filter="all"]').focus({preventScroll:true});
+  one('[data-filter][aria-pressed="true"]').focus({preventScroll:true});
 };
 one('[data-all]').onclick = showAll;
 one('.stat[href="#pubs"]').onclick=showAll;

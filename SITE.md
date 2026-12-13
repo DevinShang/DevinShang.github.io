@@ -11,7 +11,9 @@ node scripts/build.mjs
 node scripts/check.mjs
 ```
 
-Edit `scripts/profile.mjs` for the bilingual biography, research highlights, honors, talk, education and experience. Edit `assets/data/content/publications-1.js` or `publications-2.js` to add a paper. Use a unique stable ID, the full title, authors in order and the best public links available. The zero-based `equal` array identifies authors explicitly credited with equal contributions. Keep an arXiv version and its published counterpart in the same entry. Separate journal and conference papers have distinct records. The `selection` list in `scripts/library.mjs` determines which entries appear before filtering.
+Edit `scripts/profile.mjs` for the bilingual biography, research highlights, honors, talk, education and experience. Edit `assets/data/content/publications-1.js` or `publications-2.js` to add a paper. Use a unique stable ID, the full title, authors in order and the best public links available. The zero-based `equal` array identifies authors explicitly credited with equal contributions. Keep an arXiv version and its published counterpart in the same entry. Separate journal and conference papers have distinct records.
+
+The `selection` list in `scripts/library.mjs` controls the default view. Only papers and preprints marked `first` or `co-first` are eligible. The first expansion shows all such papers, and the next shows the full archive, including benchmarks and collaborations.
 
 The build generates both HTML files and three SVG covers. The chip illustration is conceptual. Its lettering-free render and the original portrait are static assets. The cover diagrams are illustrative and do not report experimental measurements.
 

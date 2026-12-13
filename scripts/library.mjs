@@ -9,7 +9,8 @@ export const models = data('models');
 export const downloads = Object.values(models.models).reduce((a,b) => a+b,0);
 export const works = [...publications1, ...publications2].sort((a,b) => b.year - a.year);
 export const papers = works.filter(p=>p.status !== 'benchmark');
-const selection = new Set(['siliconbench','aspdac27-rap','arxiv26-fabo','iccad26-drrtl','dac26-rtlbenchmt','emnlp25-syncllm','tcad25-rtlcoder','aspdac24-rtllm']);
+const firstPapers = new Set(papers.filter(p=>p.role==='first' || p.role==='co-first').map(p=>p.id));
+const selection = new Set(['aspdac27-rap','arxiv26-fabo','dac26-rtlbenchmt','emnlp25-syncllm','tcad25-rtlcoder','aspdac24-rtllm']);
 export const number = v => v.toLocaleString('en-US');
 export const esc = str => String(str).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 export const ext = (url, label, cls='') => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
@@ -77,7 +78,7 @@ function record(p,t) {
   const badge = p.id==='lad24-rtlcoder' ? `<span class="nomination">${icon('cup',14)} ${t(p.award.en,p.award.zh)}</span>` : '';
   const citation = stat?.citations ? ext(stat.url, t(`Cited by ${stat.citations}`,`被引 ${stat.citations} 次`),'cited') : '';
   return `<article class="paper" id="${p.id}" data-year="${p.year}" data-tag="${p.status}"
-      data-first="${p.role!=='co-author'}" data-selected="${selection.has(p.id)}" data-key="${esc(p.venue+' '+p.workId)}">
+      data-first="${firstPapers.has(p.id)}" data-selected="${firstPapers.has(p.id) && selection.has(p.id)}" data-key="${esc(p.venue+' '+p.workId)}">
     <div class="venue"><b>${p.status==='benchmark'?t('Project','项目'):esc(venue)} ${p.year}</b>${status?`<small>${status}</small>`:''}</div>
     <div class="paper-body">
       <h3>${ext(documentURL(p),esc(p.title))}</h3>
@@ -94,8 +95,8 @@ function record(p,t) {
 export function library(t) {
   const filters=[
     ['selected', t('Selected','精选')],
+    ['first',t('First / co-first','一作与共一')],
     ['all',t('All works','全部成果')+` (${works.length})`],
-    ['first',t('First / co-first','第一 / 共同一作')],
     ['preprint',t('Preprints','预印本')]
   ];
   return `<section class="block" id="pubs" aria-labelledby="pub-title">
@@ -105,10 +106,13 @@ export function library(t) {
       <div class="filters" role="group" aria-label="${t('Filter works','筛选成果')}">${filters.map(([key,name])=>`<button data-filter="${key}" aria-pressed="${key==='selected'}">${name}</button>`).join('')}</div>
       <label class="search">${icon('search',17)}<input id="search" type="search" autocomplete="off" aria-label="${t('Search title, author, venue or year','搜索题目、作者、会议或年份')}" placeholder="${t('Title, author, venue, year…','题目、作者、会议、年份…')}"></label>
     </div>
-    <div class="pub-note"><p>${t('* Equal contribution','* 共同贡献')} · ${t(`${papers.length} papers and preprints, ${works.length-papers.length} benchmark`,`${papers.length} 篇论文及预印本，${works.length-papers.length} 项基准`)}</p>
+    <div class="pub-note"><p>${t('* Equal contribution','* 共同贡献')}</p>
       <span role="status" id="result-count"></span></div>
     <div id="records">${works.map(p=>record(p,t)).join('\n')}</div>
     <div id="empty" hidden>${t('No matching works.','没有符合条件的成果。')} <button class="go" id="reset">${t('Clear filters','重置筛选')}</button></div>
-    <button id="expand" class="more js-only">${t(`View all ${works.length} works`,`查看全部 ${works.length} 项成果`)} ${icon('down',16)}</button>
+    <button id="expand" class="more js-only">
+      <span data-more="first">${t(`View all ${firstPapers.size} first / co-first papers`,`查看全部 ${firstPapers.size} 篇一作与共一论文`)}</span>
+      <span data-more="all" hidden>${t(`View all ${works.length} works`,`查看全部 ${works.length} 项成果`)}</span>
+      ${icon('down',16)}</button>
   </section>`;
 }

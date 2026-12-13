@@ -33,6 +33,13 @@ for (const file of ['index.html','zh.html']) {
     }
   }
   for(const p of works) assert(ids.includes(p.id),p.title);
+  const firstIds = papers.filter(p=>p.authors[0]==='Shang Liu' ||
+    (p.equal?.includes(0) && p.equal.includes(p.authors.indexOf('Shang Liu')))).map(p=>p.id);
+  assert.deepEqual(captures(/class="paper" id="([^"]+)"[^>]*data-first="true"/g),firstIds);
+  const selectedIds = captures(/class="paper" id="([^"]+)"[^>]*data-selected="true"/g);
+  assert(selectedIds.length && selectedIds.every(id=>firstIds.includes(id)),file);
+  assert(!html.match(/<section[^>]*id="about"[^>]*>[\s\S]*?<\/section>/)[0].includes('LAD Fellow'));
+  assert(html.match(/<section[^>]*id="talks"[^>]*>[\s\S]*?<\/section>/)[0].includes('IEEE LAD Fellowship'));
   assert.equal(captures(/data-cite="([^"]+)"/g).length,works.length);
   assert(html.includes(scholar.citations.all.toLocaleString('en-US')));
   assert(html.includes(downloads.toLocaleString('en-US')));
